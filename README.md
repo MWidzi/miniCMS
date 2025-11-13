@@ -2,7 +2,8 @@
 a miniature content management system made in PHP
 
 ## Features:
-adding, removing and editing records in a table displayed on the site that's saved in a sqlite database
+adding, removing and editing records in a table displayed on the site that's saved in a sqlite database.
+The table is drawn up dynamically. The website highlights the not null fields when adding or editing, as well as validates the data before it tries to add anything.
 
 ## Setup:
 ### On Windows:
